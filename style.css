@@ -1,0 +1,87 @@
+/* --- ESTILOS OPTIMIZADOS PARA SOSTENIBILIDAD (GREEN IT) --- */
+
+:root {
+  --fondo-puro: #000000; /* Negro puro: apaga los píxeles en pantallas OLED (ahorro máximo de batería) */
+  --texto-claro: #cccccc; /* Gris en lugar de blanco puro para reducir fatiga visual y consumo lumínico */
+  --color-primario: #0b2e59; /* Azul muy oscuro y desaturado */
+  --color-enlace: #4da3ff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  /* Tipografía del sistema: evita descargar archivos de fuentes externos */
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  background-color: var(--fondo-puro);
+  color: var(--texto-claro);
+  line-height: 1.6;
+}
+
+header {
+  background-color: var(--color-primario);
+  padding: 20px;
+  text-align: center;
+  border-bottom: 1px solid #333;
+  /* Eliminadas las sombras (box-shadow) para no forzar a la tarjeta gráfica (GPU) */
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li a {
+  color: var(--color-enlace);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h2 {
+  font-size: 1.8rem;
+  /* Eliminada la animación infinita (@keyframes) que mantenía la CPU trabajando al 100% */
+}
+
+.optimized-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  display: block;
+  margin: 0 auto;
+  /* Eliminado el filtro drop-shadow para ahorrar recursos de renderizado en el navegador */
+}
+
+.content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #333;
+  color: #888;
+  margin-top: 20px;
+}
